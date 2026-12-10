@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 锁屏提醒页：音乐播放器 / 来电页风格 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/reminder_background"
+    android:orientation="vertical"
+    android:paddingStart="28dp"
+    android:paddingTop="72dp"
+    android:paddingEnd="28dp"
+    android:paddingBottom="40dp">
+
+    <!-- 顶部说明 -->
+    <TextView
+        android:id="@+id/reminder_remaining"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="13sp"
+        android:textColor="@color/reminder_accent"
+        android:letterSpacing="0.05"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- 封面 -->
+    <TextView
+        android:id="@+id/reminder_cover"
+        android:layout_width="112dp"
+        android:layout_height="112dp"
+        android:background="@drawable/bg_reminder_cover"
+        android:gravity="center"
+        android:text="记"
+        android:textColor="#FFFFFF"
+        android:textSize="44sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/reminder_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="@color/reminder_text_primary"
+        android:lineSpacingMultiplier="1.15" />
+
+    <TextView
+        android:id="@+id/reminder_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textSize="15sp"
+        android:textColor="@color/reminder_text_secondary"
+        android:maxLines="3"
+        android:ellipsize="end" />
+
+    <TextView
+        android:id="@+id/reminder_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/reminder_accent" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- 倒计时进度条 -->
+    <ProgressBar
+        android:id="@+id/reminder_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:indeterminate="false"
+        android:max="30000"
+        android:progress="30000"
+        android:progressTint="@color/reminder_accent"
+        android:progressBackgroundTint="#33FFFFFF" />
+
+    <!-- 两个大按钮 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/reminder_snooze"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_reminder_secondary_button"
+            android:text="@string/picker_confirm_snooze"
+            android:textAllCaps="false"
+            android:textColor="@color/reminder_text_primary"
+            android:textSize="16sp" />
+
+        <Space
+            android:layout_width="14dp"
+            android:layout_height="1dp" />
+
+        <Button
+            android:id="@+id/reminder_done"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_reminder_primary_button"
+            android:text="@string/reminder_toggle_done"
+            android:textAllCaps="false"
+            android:textColor="#0E1519"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

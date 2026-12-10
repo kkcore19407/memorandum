@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 锁屏提醒卡片中"已完成"按钮的胶囊背景 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#2F7A8C" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+</selector>

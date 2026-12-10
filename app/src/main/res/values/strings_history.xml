@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主界面顶部图标 -->
+    <string name="action_archive_done">一键回收已完成</string>
+    <string name="action_history">过往记录</string>
+    <string name="action_recycle">回收站</string>
+
+    <!-- 一键回收 -->
+    <string name="archived_toast">已回收 %1$d 条到过往记录</string>
+    <string name="archive_none">没有需要回收的已完成任务</string>
+
+    <!-- 过往记录 -->
+    <string name="history_title">过往记录</string>
+    <string name="history_tab_view">查看</string>
+    <string name="history_tab_calendar">日期表</string>
+    <string name="history_tab_summary">完成总结</string>
+    <string name="history_count_hint">共 %1$d 条已完成，会一直保留在本机</string>
+    <string name="history_today_done">今日完成 %1$d 条</string>
+    <string name="history_today_empty">今天还没有完成的任务</string>
+    <string name="history_today_hint">完成的任务需要先在主界面点右上角 ✓ 回收，才会出现在这里</string>
+    <string name="history_empty">还没有已完成的任务</string>
+    <string name="history_select">多选删除</string>
+    <string name="history_select_exit">退出多选</string>
+    <string name="history_select_all">全选</string>
+    <string name="history_select_none">取消全选</string>
+    <string name="history_delete_selected">删除所选</string>
+    <string name="history_restore_hint">点圆点可放回主界面</string>
+    <string name="history_selected_count">已选 %1$d 条</string>
+    <string name="move_to_recycle_title">移入回收站</string>
+    <string name="move_to_recycle_one">把「%1$s」移入回收站？</string>
+    <string name="move_to_recycle_many">把所选的 %1$d 条移入回收站？</string>
+    <string name="moved_to_recycle">已移入回收站 %1$d 条</string>
+
+    <!-- 日期表 -->
+    <string name="calendar_prev">上月</string>
+    <string name="calendar_next">下月</string>
+    <string name="calendar_hint">格子里的数字 = 当天完成条数，点某天查看详情</string>
+    <string name="calendar_day_done">这天完成 %1$d 条</string>
+    <string name="calendar_day_created">这天新建、仍未完成 %1$d 条</string>
+    <string name="calendar_day_empty">这天没有记录</string>
+    <string name="calendar_pick_day">点日历里的某一天查看</string>
+
+    <!-- 完成总结 -->
+    <string name="summary_day">今日</string>
+    <string name="summary_week">本周</string>
+    <string name="summary_month">本月</string>
+    <string name="summary_done">%1$s已完成</string>
+    <string name="summary_delayed">延期完成</string>
+    <string name="summary_created">%1$s新建</string>
+    <string name="summary_pending">未完成</string>
+    <string name="summary_list_title">%1$s完成的任务（%2$d 条）</string>
+    <string name="summary_none">%1$s还没有完成的任务</string>
+
+    <!-- 回收站 -->
+    <string name="recycle_title">回收站</string>
+    <string name="recycle_empty">回收站是空的</string>
+    <string name="recycle_empty_hint">删除的任务会先放在这里，可随时恢复</string>
+    <string name="recycle_search_hint">输入关键词查找已删除的任务…</string>
+    <string name="recycle_search_none">没有找到匹配的任务</string>
+    <string name="recycle_restore">恢复</string>
+    <string name="recycle_purge">彻底删除</string>
+    <string name="recycle_empty_all">清空回收站</string>
+    <string name="recycle_count">共 %1$d 条已删除，可随时恢复</string>
+    <string name="recycle_found">找到 %1$d 条（共 %2$d 条）</string>
+    <string name="recycle_deleted_at">删除于 %1$s</string>
+    <string name="recycle_restored">「%1$s」已恢复</string>
+    <string name="recycle_purged">已彻底删除「%1$s」</string>
+    <string name="recycle_purge_confirm">彻底删除「%1$s」？此操作不可恢复。</string>
+    <string name="recycle_clear_confirm">彻底删除回收站里的 %1$d 条？此操作不可恢复。</string>
+    <string name="recycle_cleared">已清空回收站（%1$d 条）</string>
+
+    <!-- 通用 -->
+    <string name="confirm">确定</string>
+    <string name="no_time_badge">未定</string>
+</resources>

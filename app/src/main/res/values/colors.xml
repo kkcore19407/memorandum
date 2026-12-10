@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 品牌色：清新的青蓝 -->
+    <color name="brand_light">#FF2F7A8C</color>
+    <color name="brand_dark">#FF8CD3E0</color>
+
+    <!-- 浅色主题 -->
+    <color name="light_background">#FFF6F8F9</color>
+    <color name="light_surface">#FFFFFFFF</color>
+    <color name="light_surface_variant">#FFEDF1F3</color>
+    <color name="light_on_background">#FF16212A</color>
+    <color name="light_on_surface_variant">#FF5B6670</color>
+    <color name="light_outline">#FFC9D2D8</color>
+    <color name="light_error">#FFB3261E</color>
+    <color name="light_primary_container">#FFCDEBF1</color>
+
+    <!-- 深色主题 -->
+    <color name="dark_background">#FF10161B</color>
+    <color name="dark_surface">#FF1A2229</color>
+    <color name="dark_surface_variant">#FF252F37</color>
+    <color name="dark_on_background">#FFE6EDF1</color>
+    <color name="dark_on_surface_variant">#FF9FADB7</color>
+    <color name="dark_outline">#FF3B4650</color>
+    <color name="dark_error">#FFFFB4AB</color>
+
+    <!-- 小组件背景（必须是不透明的纯色，各家桌面兼容性最好） -->
+    <color name="widget_background">#FFFFFFFF</color>
+    <color name="widget_text_primary">#FF16212A</color>
+    <color name="widget_text_secondary">#FF5B6670</color>
+    <color name="widget_time_badge">#FF2F7A8C</color>
+    <color name="widget_divider">#1A16212A</color>
+    <color name="widget_dot_on">#FF16212A</color>
+    <color name="widget_dot_off">#FFA8B1B8</color>
+    <color name="widget_check_border">#FFB4C0C8</color>
+
+    <!-- 锁屏提醒页 -->
+    <color name="reminder_background">#FF0E1519</color>
+    <color name="reminder_card">#FF1C272E</color>
+    <color name="reminder_text_primary">#FFF2F6F7</color>
+    <color name="reminder_text_secondary">#FF9FB0B8</color>
+    <color name="reminder_accent">#FF7FD1DE</color>
+</resources>

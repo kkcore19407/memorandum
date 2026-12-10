@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 锁屏提醒卡片（音乐播放器风格） -->
+    <string name="reminder_toggle_done">已完成</string>
+    <string name="reminder_state_done">已完成</string>
+    <string name="reminder_done_title">已完成 · </string>
+    <string name="reminder_pending_count">还有 %1$d 条待办</string>
+    <string name="reminder_badge_now">现在</string>
+    <string name="reminder_action_next">下一条</string>
+</resources>

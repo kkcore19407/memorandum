@@ -1,0 +1,6 @@
+// 备忘录 · 顶层构建脚本
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+}

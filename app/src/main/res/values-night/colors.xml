@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_background">#FF1A2229</color>
+    <color name="widget_text_primary">#FFE6EDF1</color>
+    <color name="widget_text_secondary">#FF9FADB7</color>
+    <color name="widget_time_badge">#FF8CD3E0</color>
+    <color name="widget_divider">#26FFFFFF</color>
+    <color name="widget_dot_on">#FFF2F6F7</color>
+    <color name="widget_dot_off">#FF5F6A73</color>
+    <color name="widget_check_border">#FF55626C</color>
+</resources>
